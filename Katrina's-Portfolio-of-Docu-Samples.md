@@ -13,3 +13,9 @@ Here is my documentation.
 ![This is a lake](https://github.com/katrinags/software-documentation-katrina/blob/main/1.jpg)
 
 [sample_email@gmail.com](mailto:sample_email@gmail.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
