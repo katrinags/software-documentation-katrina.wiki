@@ -6,3 +6,5 @@ Here is my documentation.
 --- | --- | --- | ---
 
 ![This is a lake](https://github.com/katrinags/software-documentation-katrina/blob/main/1.jpg)
+
+[sample_email@gmail.com](mailto:sample_email@gmail.com)
