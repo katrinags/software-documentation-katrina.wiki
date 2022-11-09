@@ -4,3 +4,5 @@ Here is my documentation.
 
 | column 1 | column 2 | column 3 | column 4 |
 --- | --- | --- | ---
+
+![This is a lake](https://github.com/katrinags/software-documentation-katrina/blob/main/1.jpg)
