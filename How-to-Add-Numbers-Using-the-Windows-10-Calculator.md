@@ -10,7 +10,7 @@ image here
 
 # Prerequisites
 
-text
+The software calculator is developed by Microsoft and included in Windows. Your computer or your laptop should already come with its own calculator. All versions of Windows have a built-in calculator application by default.
 
 # Steps
 
