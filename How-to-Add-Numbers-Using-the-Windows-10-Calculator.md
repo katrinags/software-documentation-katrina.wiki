@@ -1,6 +1,8 @@
 # Summary
 
-The calculator app is a tool that figures out math calculations for you. It's useful for when you want to do math fast, without doing the calculations yourself. In the calculator app you can add, subtract, multiply, and divide numbers.
+The calculator application is a tool that can perform simple and complex mathematical operations. It offers standard, scientific, programming, and converter calculator functionalities. This application can be useful in managing your finances, evaluate algebra, as well as plot and analyze equations on a graph.
+
+In this guide, you will learn how to add numbers using the calculator app in Windows 10.
 
 Here is what the calculator app looks like:
 
