@@ -1,6 +1,6 @@
 # Summary
 
-The calculator application is a tool that can perform simple and complex mathematical operations. It offers standard, scientific, programming, and converter calculator functionalities. This application can be useful in managing your finances, evaluate algebra, as well as plot and analyze equations on a graph.
+The calculator application is a tool that can perform simple and complex mathematical operations. It offers standard, scientific, programming, and converter calculator functionalities. This application can be useful for managing your finances, evaluate algebra, as well as plot and analyze equations on a graph.
 
 In this guide, you will learn how to add numbers using the calculator app in Windows 10.
 
