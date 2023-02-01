@@ -15,8 +15,14 @@ The software calculator is developed by Microsoft and included in Windows. Your 
 # Steps
 
 1. To get started, select the **Start** button on the bottom-left of the screen, and then select **Calculator** in the list of apps.
+
 ![Click the start button and select the calculator](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-1.png)
-2. text
+
+2. To begin adding numbers (1 + 1), click the left mouse button on 1. After clicking 1, a 1 appears in the input field as shown below.
+
+image here
+
+
 3. text
 
 # Result
