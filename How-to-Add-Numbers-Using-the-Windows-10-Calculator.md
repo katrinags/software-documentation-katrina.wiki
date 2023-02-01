@@ -18,24 +18,24 @@ The software calculator is developed by Microsoft and included in Windows. Your 
 
 ![Click the start button and select the calculator](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-1.png)
 
-2. To begin adding numbers (_2 + 1_), first click the left mouse button on **2**. After clicking **2**, a **2** appears in the input field as shown below.
+2. To begin adding numbers (2 + 1), first click the left mouse button on **2**. After clicking **2**, a **2** appears in the input field as shown below.
 
 image here
 
 
-3. To add the next number in your calculation, click the left mouse button on the plus (+) sign. After clicking the plus (+) sign a "2 +" at the top of the input field. This shows you what you pressed so far.
+3. To add the next number in your calculation, click the left mouse button on the **plus (+) sign**. After clicking the **plus (+) sign** a "2 +" should show at the top of the input field. This shows the number you have pressed on previously.
 
 image here
 
-4. To complete your equation, click the left mouse button on 1. After clicking 1, a 1 appears in the input field as shown below.
+4. To complete your equation, click the left mouse button on **1**. After clicking **1**, a **1** appears in the input field as shown below.
 
 image here
 
-5. To sum your equation, click the left mouse button on the blue equal sign. This sums up your calculation "2 + 1." Your result appears on the input field. You're done!
+5. To sum your equation, click the left mouse button on the **equal (=) sign**. This sums up your calculation **"2 + 1"**. Your result **(3)** appears on the input field. You're done!
 
 image here
 
-6. To erase your calculations and start a new one, press the C button. C stands for "Clear all entries."
+6. To erase your calculations and start a new one, press the **C** button. **C** stands for **"Clear all entries"**.
 
 image here
 
