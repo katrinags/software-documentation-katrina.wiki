@@ -28,15 +28,15 @@ The software calculator is developed by Microsoft and included in Windows. Your 
 
 4. To complete your equation, click the left mouse button on **1**. After clicking **1**, a **1** appears in the input field as shown below.
 
-image here
+![Click on "1" to complete the equation](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-4.png)
 
-5. To sum your equation, click the left mouse button on the **equal (=) sign**. This sums up your calculation **"2 + 1"**. Your result **(3)** appears on the input field. You're done!
+5. To sum your equation, click the left mouse button on the blue **equal (=) sign**. This sums up your calculation **"2 + 1"**. Your result **(3)** appears on the input field. You're done!
 
-image here
+![Click the equal (=) sign to sum up your calculation](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-5.png)
 
 6. To erase your calculations and start a new one, press the **C** button. **C** stands for **"Clear all entries"**.
 
-image here
+![Click on "C" to erase your calculations](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-6.png)
 
 # Result
 
