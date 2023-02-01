@@ -15,7 +15,7 @@ The software calculator is developed by Microsoft and included in Windows. Your 
 # Steps
 
 1. To get started, select the **Start** button on the bottom-left of the screen, and then select **Calculator** in the list of apps.
-image here
+![Click the start button and select the calculator](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-1.png)
 2. text
 3. text
 
