@@ -1,4 +1,4 @@
-# Summary
+# About the Calculator App in Windows 10
 
 The calculator application is a tool that can perform simple and complex mathematical operations. It offers standard, scientific, programming, and converter calculator functionalities. This application can be useful for managing your finances, evaluating algebra, as well as plotting and analyzing equations on a graph.
 
@@ -12,7 +12,7 @@ Here is what the calculator app looks like:
 
 The software calculator is developed by Microsoft and included in Windows. Your computer or your laptop should already come with its own calculator. All versions of Windows have a built-in calculator application by default.
 
-# Steps
+# How to Add Numbers
 
 1. To get started, select the **Start** button on the bottom-left of the screen, and then select **Calculator** in the list of apps.
 
@@ -37,11 +37,3 @@ The software calculator is developed by Microsoft and included in Windows. Your 
 6. To erase your calculations and start a new one, press the **C** button. **C** stands for **"Clear all entries"**.
 
 ![Click on "C" to erase your calculations](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-6.png)
-
-# Result
-
-text
-
-# Example
-
-text
