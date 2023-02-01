@@ -24,7 +24,7 @@ The software calculator is developed by Microsoft and included in Windows. Your 
 
 3. To add the next number in your calculation, click the left mouse button on the **plus (+) sign**. After clicking the **plus (+) sign**, a "2 +" should show at the top of the input field. This shows the number you have pressed on previously.
 
-image here
+![Click the plus (+) sign to start adding](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-3.png)
 
 4. To complete your equation, click the left mouse button on **1**. After clicking **1**, a **1** appears in the input field as shown below.
 
