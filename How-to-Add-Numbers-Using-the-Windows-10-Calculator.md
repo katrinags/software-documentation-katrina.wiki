@@ -16,12 +16,11 @@ The software calculator is developed by Microsoft and included in Windows. Your 
 
 1. To get started, select the **Start** button on the bottom-left of the screen, and then select **Calculator** in the list of apps.
 
-![Click the start button and select the calculator](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-1.png)
+![Click the start button and select the calculator](https://github.com/katrinags/software-documentation-katrina/blob/main/Step%201.PNG)
 
 2. To begin adding numbers (2 + 1), first click the left mouse button on **2**. After clicking **2**, a **2** appears in the input field as shown below.
 
-image here
-
+![Pressing a button makes it appear in the input field](https://github.com/katrinags/software-documentation-katrina/blob/main/Step-2.png)
 
 3. To add the next number in your calculation, click the left mouse button on the **plus (+) sign**. After clicking the **plus (+) sign**, a "2 +" should show at the top of the input field. This shows the number you have pressed on previously.
 
