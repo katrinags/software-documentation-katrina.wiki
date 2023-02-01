@@ -6,7 +6,7 @@ In this guide, you will learn how to add numbers using the calculator app in Win
 
 Here is what the calculator app looks like:
 
-image here
+![Windows 10 calculator application](https://github.com/katrinags/software-documentation-katrina/blob/main/Summary.PNG)
 
 # Prerequisites
 
