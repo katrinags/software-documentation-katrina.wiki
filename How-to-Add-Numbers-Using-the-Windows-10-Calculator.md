@@ -14,7 +14,8 @@ The software calculator is developed by Microsoft and included in Windows. Your 
 
 # Steps
 
-1. text
+1. To get started, select the **Start** button on the bottom-left of the screen, and then select **Calculator** in the list of apps.
+image here
 2. text
 3. text
 
